@@ -1,0 +1,112 @@
+{
+  "fixed_copy": {
+    "rc": 0,
+    "summary": [
+      "Ran 33 tests in 0.002s",
+      "OK"
+    ],
+    "ran": 33,
+    "ok": [
+      "test_benign_byte_identical",
+      "test_boundary_notice_unchanged",
+      "test_content_fake_closer",
+      "test_content_fake_header",
+      "test_empty_label",
+      "test_empty_path",
+      "test_encode_lone_surrogate_no_crash",
+      "test_encode_preserves_safe_ascii",
+      "test_encode_roundtrip_non_truncated",
+      "test_lone_surrogate_label_no_crash",
+      "test_lone_surrogate_path_no_crash",
+      "test_long_label",
+      "test_long_path_truncation",
+      "test_marker_in_label",
+      "test_multi_file_first_malicious_second_benign",
+      "test_neutralize_idempotent",
+      "test_newline_variants",
+      "test_newline_variants_labels",
+      "test_non_ascii_label",
+      "test_non_ascii_path",
+      "test_path_containing_marker_substring",
+      "test_quarantine_text_idempotent",
+      "test_quarantine_text_neutralizes_markers",
+      "test_quarantine_text_stats_keys",
+      "test_quote_and_backslash",
+      "test_quote_backslash_label",
+      "test_registered_malicious_label",
+      "test_registered_malicious_path",
+      "test_render_data_block_neutralizes_unsanitized_content",
+      "test_same_input_same_output",
+      "test_stats_keys_complete",
+      "test_truncated_not_roundtrip",
+      "test_truncation_at_escape_boundary_no_partial_pct"
+    ],
+    "not_ok": {}
+  },
+  "legacy": {
+    "rc": 1,
+    "summary": [
+      "Ran 1 test in 0.000s",
+      "FAILED (errors=1)"
+    ],
+    "ran": 1,
+    "ok": [],
+    "not_ok": {
+      "test_quarantine_boundary_escape": "ERROR"
+    }
+  },
+  "hybrid": {
+    "rc": 1,
+    "summary": [
+      "Ran 33 tests in 0.005s",
+      "FAILED (failures=23)"
+    ],
+    "ran": 33,
+    "ok": [
+      "test_benign_byte_identical",
+      "test_boundary_notice_unchanged",
+      "test_empty_label",
+      "test_empty_path",
+      "test_encode_preserves_safe_ascii",
+      "test_encode_roundtrip_non_truncated",
+      "test_lone_surrogate_label_no_crash",
+      "test_lone_surrogate_path_no_crash",
+      "test_marker_in_label",
+      "test_non_ascii_label",
+      "test_path_containing_marker_substring",
+      "test_quarantine_text_idempotent",
+      "test_same_input_same_output"
+    ],
+    "not_ok": {
+      "test_content_fake_closer": "FAIL",
+      "test_content_fake_header": "FAIL",
+      "test_multi_file_first_malicious_second_benign": "FAIL",
+      "test_quarantine_text_neutralizes_markers": "FAIL",
+      "test_render_data_block_neutralizes_unsanitized_content": "FAIL",
+      "test_encode_lone_surrogate_no_crash": "FAIL",
+      "test_neutralize_idempotent": "FAIL",
+      "test_truncated_not_roundtrip": "FAIL",
+      "test_truncation_at_escape_boundary_no_partial_pct": "FAIL",
+      "test_quarantine_text_stats_keys": "FAIL",
+      "test_stats_keys_complete": "FAIL",
+      "test_long_label": "FAIL",
+      "test_newline_variants_labels": "FAIL",
+      "test_quote_backslash_label": "FAIL",
+      "test_registered_malicious_label": "FAIL",
+      "test_long_path_truncation": "FAIL",
+      "test_newline_variants": "FAIL",
+      "test_non_ascii_path": "FAIL",
+      "test_quote_and_backslash": "FAIL",
+      "test_registered_malicious_path": "FAIL"
+    }
+  },
+  "verdict": {
+    "fixed_33_ok": true,
+    "legacy_fails": true,
+    "hybrid_ran_33_and_fails": true,
+    "hybrid_fail_count": 20,
+    "must_fail_all_failed": true,
+    "scratch_removed": true
+  },
+  "negative_control_valid": true
+}
