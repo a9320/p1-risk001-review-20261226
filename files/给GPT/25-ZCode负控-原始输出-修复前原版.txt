@@ -1,0 +1,19 @@
+test_quarantine_boundary_escape (unittest.loader._FailedTest.test_quarantine_boundary_escape) ... ERROR
+
+======================================================================
+ERROR: test_quarantine_boundary_escape (unittest.loader._FailedTest.test_quarantine_boundary_escape)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_quarantine_boundary_escape
+Traceback (most recent call last):
+  File "D:\python\python3.12.10\Lib\unittest\loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\desk-top\NVIDIA DGX Spark黑客松\ic27-tmp\p1-zcode-review-20261225\negctl\tests\test_quarantine_boundary_escape.py", line 15, in <module>
+    from agent.analysis.quarantine import (
+ImportError: cannot import name '_encode_label' from 'agent.analysis.quarantine' (D:\desk-top\NVIDIA DGX Spark黑客松\ic27-tmp\p1-zcode-review-20261225\negctl\agent\analysis\quarantine.py)
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)
