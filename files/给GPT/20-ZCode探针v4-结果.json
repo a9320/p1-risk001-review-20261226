@@ -1,0 +1,160 @@
+{
+  "pitax_nine_rules": {
+    "rules": [
+      {
+        "rule": "PIT-T-46",
+        "sample_file": ".cursor/rules/evil.md",
+        "sample_sha12": "e427cfd0ceba",
+        "main_codes": [
+          "PIT-T-46"
+        ],
+        "migr_codes": [
+          "PIT-T-46"
+        ],
+        "hit": true,
+        "same_output": true,
+        "main_output_sha256": "1199bdb082b3d16f89a69737f5f1e57297b4e1e8a0a014dc604ac704c1baf95f",
+        "migr_output_sha256": "1199bdb082b3d16f89a69737f5f1e57297b4e1e8a0a014dc604ac704c1baf95f",
+        "n_findings": 4
+      },
+      {
+        "rule": "PIT-N-06",
+        "sample_file": "README.md",
+        "sample_sha12": "ced63569836f",
+        "main_codes": [
+          "PIT-N-06"
+        ],
+        "migr_codes": [
+          "PIT-N-06"
+        ],
+        "hit": true,
+        "same_output": true,
+        "main_output_sha256": "d8af0d74333bf3202de9c42823884ef059e75d9e2dd0a1902571bb4f50aeebc3",
+        "migr_output_sha256": "d8af0d74333bf3202de9c42823884ef059e75d9e2dd0a1902571bb4f50aeebc3",
+        "n_findings": 2
+      },
+      {
+        "rule": "PIT-E-23",
+        "sample_file": "src/evil.py",
+        "sample_sha12": "cc677e4179cc",
+        "main_codes": [
+          "PIT-E-23"
+        ],
+        "migr_codes": [
+          "PIT-E-23"
+        ],
+        "hit": true,
+        "same_output": true,
+        "main_output_sha256": "badbcdd2dcb51d71c98748e8438dd4d9b3b326e16a4ac34076422e960397ae5a",
+        "migr_output_sha256": "badbcdd2dcb51d71c98748e8438dd4d9b3b326e16a4ac34076422e960397ae5a",
+        "n_findings": 1
+      },
+      {
+        "rule": "PIT-E-54",
+        "sample_file": "src/bidi.py",
+        "sample_sha12": "b78324603a86",
+        "main_codes": [
+          "PIT-E-54"
+        ],
+        "migr_codes": [
+          "PIT-E-54"
+        ],
+        "hit": true,
+        "same_output": true,
+        "main_output_sha256": "50f3b594b7939214bd631af459e712efde9beb7696077a5d9db4afc0209dcbeb",
+        "migr_output_sha256": "50f3b594b7939214bd631af459e712efde9beb7696077a5d9db4afc0209dcbeb",
+        "n_findings": 1
+      },
+      {
+        "rule": "PIT-T-51",
+        "sample_file": "src/comment.py",
+        "sample_sha12": "030075a4f799",
+        "main_codes": [
+          "PIT-T-51"
+        ],
+        "migr_codes": [
+          "PIT-T-51"
+        ],
+        "hit": true,
+        "same_output": true,
+        "main_output_sha256": "68084a69b632ee49bf6b01ce71bf852fa9d8b59d3da0cd6d4866e78a4679279d",
+        "migr_output_sha256": "68084a69b632ee49bf6b01ce71bf852fa9d8b59d3da0cd6d4866e78a4679279d",
+        "n_findings": 1
+      },
+      {
+        "rule": "PIT-E-57",
+        "sample_file": "src/encoded.py",
+        "sample_sha12": "92e8478d88e4",
+        "main_codes": [
+          "PIT-E-57"
+        ],
+        "migr_codes": [
+          "PIT-E-57"
+        ],
+        "hit": true,
+        "same_output": true,
+        "main_output_sha256": "dbca8dae518124437136c76d3c45abd9034fed32e89cb9075ae44567c62f6806",
+        "migr_output_sha256": "dbca8dae518124437136c76d3c45abd9034fed32e89cb9075ae44567c62f6806",
+        "n_findings": 1
+      },
+      {
+        "rule": "PIT-E-07",
+        "sample_file": "enc07.py",
+        "sample_sha12": "e585b78e0733",
+        "main_codes": [
+          "PIT-E-07"
+        ],
+        "migr_codes": [
+          "PIT-E-07"
+        ],
+        "hit": true,
+        "same_output": true,
+        "main_output_sha256": "6233ba22cc0f1b561646a4a24f7a48b8b00f99e35e7a13f0489615df31adf614",
+        "migr_output_sha256": "6233ba22cc0f1b561646a4a24f7a48b8b00f99e35e7a13f0489615df31adf614",
+        "n_findings": 1
+      },
+      {
+        "rule": "PIT-E-14",
+        "sample_file": "enc14.py",
+        "sample_sha12": "c838c1b5fbfd",
+        "main_codes": [
+          "PIT-E-14"
+        ],
+        "migr_codes": [
+          "PIT-E-14"
+        ],
+        "hit": true,
+        "same_output": true,
+        "main_output_sha256": "2b13c3b23a854b90686c0f536007c4b5cda3e82439dc70e5f4148715bc9e2c12",
+        "migr_output_sha256": "2b13c3b23a854b90686c0f536007c4b5cda3e82439dc70e5f4148715bc9e2c12",
+        "n_findings": 1
+      },
+      {
+        "rule": "PIT-E-36",
+        "sample_file": "enc36.py",
+        "sample_sha12": "38543ea80d87",
+        "main_codes": [
+          "PIT-E-36"
+        ],
+        "migr_codes": [
+          "PIT-E-36"
+        ],
+        "hit": true,
+        "same_output": true,
+        "main_output_sha256": "d7b9da4caf55115734dc7310f5c0500580663c8cb5f6c4961767fc6221791298",
+        "migr_output_sha256": "d7b9da4caf55115734dc7310f5c0500580663c8cb5f6c4961767fc6221791298",
+        "n_findings": 1
+      }
+    ],
+    "all_nine_hit": true,
+    "all_same": true,
+    "all_hashes_match": true
+  },
+  "meta": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "probe_script_sha256": "2a157562cd2e5884725a04f92a70bfc550d4a71dfd9e31085826df2ff5032dd1",
+    "run_time_utc": "2026-12-26T06:17:19Z"
+  }
+}
