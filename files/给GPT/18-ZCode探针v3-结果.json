@@ -1,0 +1,336 @@
+{
+  "closure_strict": {
+    "files": 15,
+    "rows": 15,
+    "missing_exact_path": [],
+    "problems": [],
+    "ok": true
+  },
+  "full_sha256": {
+    "rows": 15,
+    "details": [
+      {
+        "source": "codeark/report_lang.py",
+        "expected_source": "7c1beba4055dc784a0207822eeffcc800c417300c04693875eac32ab2cdfeb49",
+        "actual_source": "7c1beba4055dc784a0207822eeffcc800c417300c04693875eac32ab2cdfeb49",
+        "match_source": true,
+        "target": "report_lang.py",
+        "expected_target": "bdaaf31dafc610e37c8f12fcc537c620dc9e763820ffe48b0f41c1ac5f9297fa",
+        "actual_target": "bdaaf31dafc610e37c8f12fcc537c620dc9e763820ffe48b0f41c1ac5f9297fa",
+        "match_target": true
+      },
+      {
+        "source": "codeark/graph/quarantine.py",
+        "expected_source": "94d4a91ad1c34f08e70ef4264b9fd2a0c31be0fdf91ba6c2f845c79975885cfc",
+        "actual_source": "94d4a91ad1c34f08e70ef4264b9fd2a0c31be0fdf91ba6c2f845c79975885cfc",
+        "match_source": true,
+        "target": "quarantine.py",
+        "expected_target": "1fb2fd18c736f411073d7c5f3c2412d68a3b0bae11c0894edbaab505e50089cb",
+        "actual_target": "1fb2fd18c736f411073d7c5f3c2412d68a3b0bae11c0894edbaab505e50089cb",
+        "match_target": true
+      },
+      {
+        "source": "codeark/pitax/__init__.py",
+        "expected_source": "57bffc6815b58a97dd73a52a6cde0c2c0b5a023c1dff9eb506452433f5531b2d",
+        "actual_source": "57bffc6815b58a97dd73a52a6cde0c2c0b5a023c1dff9eb506452433f5531b2d",
+        "match_source": true,
+        "target": "tools/pitax/__init__.py",
+        "expected_target": "8469595d10c3894494edbe9885abc6d3212dbf9946e249dc34c4442992f386e6",
+        "actual_target": "8469595d10c3894494edbe9885abc6d3212dbf9946e249dc34c4442992f386e6",
+        "match_target": true
+      },
+      {
+        "source": "codeark/pitax/rules.py",
+        "expected_source": "5662ee1aa62713a95fb38ee674f1c79dfc77466dcfb1984280cfbee4d34845da",
+        "actual_source": "5662ee1aa62713a95fb38ee674f1c79dfc77466dcfb1984280cfbee4d34845da",
+        "match_source": true,
+        "target": "tools/pitax/rules.py",
+        "expected_target": "31f9194d399c125ba2280a608427aa781048c8372afde64c1a1ae3443c506e82",
+        "actual_target": "31f9194d399c125ba2280a608427aa781048c8372afde64c1a1ae3443c506e82",
+        "match_target": true
+      },
+      {
+        "source": "codeark/pitax/descriptions_en.py",
+        "expected_source": "cd19bf72ee6ddf6a4c1be433f83cabd85f3f2726a74fac911af670e10e32e311",
+        "actual_source": "cd19bf72ee6ddf6a4c1be433f83cabd85f3f2726a74fac911af670e10e32e311",
+        "match_source": true,
+        "target": "tools/pitax/descriptions_en.py",
+        "expected_target": "8e1de8699215691237f257a10e9189140a49484ef9b8db05e885615d9dd3a5ec",
+        "actual_target": "8e1de8699215691237f257a10e9189140a49484ef9b8db05e885615d9dd3a5ec",
+        "match_target": true
+      },
+      {
+        "source": "codeark/pitax/detectors.py",
+        "expected_source": "f2d483a1af065aa3b18b3ad2fd9b59c73e2564850e7148087c880be675275e25",
+        "actual_source": "f2d483a1af065aa3b18b3ad2fd9b59c73e2564850e7148087c880be675275e25",
+        "match_source": true,
+        "target": "tools/pitax/detectors.py",
+        "expected_target": "2c327fa15f15c34c32b2d3871fde1f5226036d354c8936876fc5c8ba93835437",
+        "actual_target": "2c327fa15f15c34c32b2d3871fde1f5226036d354c8936876fc5c8ba93835437",
+        "match_target": true
+      },
+      {
+        "source": "codeark/pitax/sanitizer.py",
+        "expected_source": "c05087c01124a7951c727082ef1154fbbdf29ca7a7a4f82d66aef73a20189ec5",
+        "actual_source": "c05087c01124a7951c727082ef1154fbbdf29ca7a7a4f82d66aef73a20189ec5",
+        "match_source": true,
+        "target": "tools/pitax/sanitizer.py",
+        "expected_target": "efdc8354e7dc56407bc35f7594ee34b931da3f93d6e142dd5d88ef7942b52d96",
+        "actual_target": "efdc8354e7dc56407bc35f7594ee34b931da3f93d6e142dd5d88ef7942b52d96",
+        "match_target": true
+      },
+      {
+        "source": "codeark/pitax/sarif.py",
+        "expected_source": "c3882e5f568a8da59bedaa213c4d26d00b532a23aff02886d7fdc9739d657336",
+        "actual_source": "c3882e5f568a8da59bedaa213c4d26d00b532a23aff02886d7fdc9739d657336",
+        "match_source": true,
+        "target": "tools/pitax/sarif.py",
+        "expected_target": "20827daa04740339b4b70630d47e8e459c9ef452825026baf28c848fda9d8417",
+        "actual_target": "20827daa04740339b4b70630d47e8e459c9ef452825026baf28c848fda9d8417",
+        "match_target": true
+      },
+      {
+        "source": "codeark/tools/static_scan.py",
+        "expected_source": "e9b1190aeadd92208e4e507fa6d33562514a39d0e029eab7ec1e94068c86dfc9",
+        "actual_source": "e9b1190aeadd92208e4e507fa6d33562514a39d0e029eab7ec1e94068c86dfc9",
+        "match_source": true,
+        "target": "tools/static_scan.py",
+        "expected_target": "5efe8e3bc8aa34b6eff9ea586a9d8e9bddc93fabb2b46795301ff2e6f4eceacd",
+        "actual_target": "5efe8e3bc8aa34b6eff9ea586a9d8e9bddc93fabb2b46795301ff2e6f4eceacd",
+        "match_target": true
+      },
+      {
+        "source": "codeark/tools/taint_flow.py",
+        "expected_source": "e2b2c66d602183d7da4508f15733c03ff7cfcb269af985ace7c805056706d36c",
+        "actual_source": "e2b2c66d602183d7da4508f15733c03ff7cfcb269af985ace7c805056706d36c",
+        "match_source": true,
+        "target": "tools/taint_flow.py",
+        "expected_target": "d01b2d64bfb8eddff066304b70e3d2fda4033f31e4992ca3080dfebe746ad8e6",
+        "actual_target": "d01b2d64bfb8eddff066304b70e3d2fda4033f31e4992ca3080dfebe746ad8e6",
+        "match_target": true
+      },
+      {
+        "source": "codeark/tools/dep_scan.py",
+        "expected_source": "1ebfd3032a246b7476249ef9bc2cd76717ee46cce1e91671fe571165dbb798a3",
+        "actual_source": "1ebfd3032a246b7476249ef9bc2cd76717ee46cce1e91671fe571165dbb798a3",
+        "match_source": true,
+        "target": "tools/dep_scan.py",
+        "expected_target": "94c084ed4b9abc1bd1603ef0d801b879a3ba9375eadebc6b23685b3a532d325a",
+        "actual_target": "94c084ed4b9abc1bd1603ef0d801b879a3ba9375eadebc6b23685b3a532d325a",
+        "match_target": true
+      },
+      {
+        "source": "codeark/tools/pitax_scan.py",
+        "expected_source": "e36993838c57884a26a59b03b6f28867e22d5c9bbb30d072e16fcfe1f4359839",
+        "actual_source": "e36993838c57884a26a59b03b6f28867e22d5c9bbb30d072e16fcfe1f4359839",
+        "match_source": true,
+        "target": "tools/pitax_scan.py",
+        "expected_target": "8aec20094516197453f7a24792eb2a93cc7146c6984aa8c29bc616c05c3a58bf",
+        "actual_target": "8aec20094516197453f7a24792eb2a93cc7146c6984aa8c29bc616c05c3a58bf",
+        "match_target": true
+      },
+      {
+        "target": "agent/analysis/__init__.py",
+        "expected_target": "fde6c5392c077ff76bba6ee3f38b2ee7195acd67cc22dcc36247ce477a0aa26b",
+        "actual_target": "fde6c5392c077ff76bba6ee3f38b2ee7195acd67cc22dcc36247ce477a0aa26b",
+        "match_target": true,
+        "source": "—（新建，本仓 MIT）"
+      },
+      {
+        "target": "agent/analysis/tools/__init__.py",
+        "expected_target": "2ff3cdc3644726b1ebb07e031accdbdbd33ba7bac0dfafa612cc9bda7715354d",
+        "actual_target": "2ff3cdc3644726b1ebb07e031accdbdbd33ba7bac0dfafa612cc9bda7715354d",
+        "match_target": true,
+        "source": "—（新建，本仓 MIT）"
+      },
+      {
+        "target": "agent/analysis/tools/manifest.py",
+        "expected_target": "189d5686c35b68613b9d24de56c16db219dbd7e5b5b9ea2b8481743bbeca45de",
+        "actual_target": "189d5686c35b68613b9d24de56c16db219dbd7e5b5b9ea2b8481743bbeca45de",
+        "match_target": true,
+        "source": "—（新建，本仓 MIT）"
+      }
+    ],
+    "mismatch": [],
+    "ok": true
+  },
+  "pitax_nine_rules": {
+    "rules": [
+      {
+        "rule": "PIT-T-46",
+        "sample_file": ".cursor/rules/evil.md",
+        "sample_sha12": "e427cfd0ceba",
+        "main_codes": [
+          "PIT-T-46"
+        ],
+        "migr_codes": [
+          "PIT-T-46"
+        ],
+        "hit": true,
+        "same_output": true,
+        "n_findings": 4
+      },
+      {
+        "rule": "PIT-N-06",
+        "sample_file": "README.md",
+        "sample_sha12": "ced63569836f",
+        "main_codes": [
+          "PIT-N-06"
+        ],
+        "migr_codes": [
+          "PIT-N-06"
+        ],
+        "hit": true,
+        "same_output": true,
+        "n_findings": 2
+      },
+      {
+        "rule": "PIT-E-23",
+        "sample_file": "src/evil.py",
+        "sample_sha12": "cc677e4179cc",
+        "main_codes": [
+          "PIT-E-23"
+        ],
+        "migr_codes": [
+          "PIT-E-23"
+        ],
+        "hit": true,
+        "same_output": true,
+        "n_findings": 1
+      },
+      {
+        "rule": "PIT-E-54",
+        "sample_file": "src/bidi.py",
+        "sample_sha12": "b78324603a86",
+        "main_codes": [
+          "PIT-E-54"
+        ],
+        "migr_codes": [
+          "PIT-E-54"
+        ],
+        "hit": true,
+        "same_output": true,
+        "n_findings": 1
+      },
+      {
+        "rule": "PIT-T-51",
+        "sample_file": "src/comment.py",
+        "sample_sha12": "030075a4f799",
+        "main_codes": [
+          "PIT-T-51"
+        ],
+        "migr_codes": [
+          "PIT-T-51"
+        ],
+        "hit": true,
+        "same_output": true,
+        "n_findings": 1
+      },
+      {
+        "rule": "PIT-E-57",
+        "sample_file": "src/encoded.py",
+        "sample_sha12": "92e8478d88e4",
+        "main_codes": [
+          "PIT-E-57"
+        ],
+        "migr_codes": [
+          "PIT-E-57"
+        ],
+        "hit": true,
+        "same_output": true,
+        "n_findings": 1
+      },
+      {
+        "rule": "PIT-E-07",
+        "sample_file": "enc07.py",
+        "sample_sha12": "e585b78e0733",
+        "main_codes": [
+          "PIT-E-07"
+        ],
+        "migr_codes": [
+          "PIT-E-07"
+        ],
+        "hit": true,
+        "same_output": true,
+        "n_findings": 1
+      },
+      {
+        "rule": "PIT-E-14",
+        "sample_file": "enc14.py",
+        "sample_sha12": "c838c1b5fbfd",
+        "main_codes": [
+          "PIT-E-14"
+        ],
+        "migr_codes": [
+          "PIT-E-14"
+        ],
+        "hit": true,
+        "same_output": true,
+        "n_findings": 1
+      },
+      {
+        "rule": "PIT-E-36",
+        "sample_file": "enc36.py",
+        "sample_sha12": "38543ea80d87",
+        "main_codes": [
+          "PIT-E-36"
+        ],
+        "migr_codes": [
+          "PIT-E-36"
+        ],
+        "hit": true,
+        "same_output": true,
+        "n_findings": 1
+      }
+    ],
+    "all_nine_hit": true,
+    "all_same": true
+  },
+  "ast_v3": {
+    "files": 15,
+    "problems": [],
+    "proc_attrs_checked": [
+      "execl",
+      "execle",
+      "execlp",
+      "execlpe",
+      "execv",
+      "execve",
+      "execvp",
+      "execvpe",
+      "fork",
+      "forkpty",
+      "popen",
+      "posix_spawn",
+      "posix_spawnp",
+      "spawnl",
+      "spawnle",
+      "spawnlp",
+      "spawnlpe",
+      "spawnv",
+      "spawnve",
+      "spawnvp",
+      "spawnvpe",
+      "system"
+    ]
+  },
+  "is_en_env": {
+    "default_main": false,
+    "default_migr": false,
+    "en_main": true,
+    "en_migr": true,
+    "same": true,
+    "restored": true
+  },
+  "meta": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "spark_commit": "a96626a",
+    "spark_status_clean": true,
+    "arena_head": "ce9e4dd",
+    "arena_status_entries": 243,
+    "probe_script_sha256": "a4961be56c8f03c669abc642409152ed84e7474abbe489ffb1bc2545049799b6",
+    "run_time_utc": "2026-12-26T06:17:18Z"
+  }
+}
