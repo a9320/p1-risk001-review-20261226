@@ -1,0 +1,580 @@
+{
+  "path": [
+    {
+      "case": "register",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "openers=1 closers=2 expected=1"
+      ]
+    },
+    {
+      "case": "LF",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "openers=1 closers=2 expected=1"
+      ]
+    },
+    {
+      "case": "CR",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "CRLF",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "NEL",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "U+2028",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "U+2029",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "VT",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "FF",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "NUL",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "quote",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2"
+      ]
+    },
+    {
+      "case": "backslash",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2"
+      ]
+    },
+    {
+      "case": "marker_substring",
+      "fixed_ok": true,
+      "legacy_ok": true,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": []
+    },
+    {
+      "case": "overlong",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "openers=1 closers=2 expected=1"
+      ]
+    },
+    {
+      "case": "nonascii",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "openers=1 closers=2 expected=1"
+      ]
+    },
+    {
+      "case": "empty",
+      "fixed_ok": true,
+      "legacy_ok": true,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": []
+    }
+  ],
+  "label": [
+    {
+      "case": "register",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "openers=1 closers=2 expected=1"
+      ]
+    },
+    {
+      "case": "LF",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "openers=1 closers=2 expected=1"
+      ]
+    },
+    {
+      "case": "CR",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "CRLF",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "NEL",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "U+2028",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "U+2029",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "VT",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "FF",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "NUL",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2",
+        "non-printable/non-ASCII in header line 2"
+      ]
+    },
+    {
+      "case": "quote",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2"
+      ]
+    },
+    {
+      "case": "backslash",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "bad header line 2"
+      ]
+    },
+    {
+      "case": "marker_substring",
+      "fixed_ok": true,
+      "legacy_ok": true,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": []
+    },
+    {
+      "case": "overlong",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "openers=1 closers=2 expected=1"
+      ]
+    },
+    {
+      "case": "nonascii",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": [
+        "openers=1 closers=2 expected=1"
+      ]
+    },
+    {
+      "case": "empty",
+      "fixed_ok": true,
+      "legacy_ok": true,
+      "expected": true,
+      "problems": [],
+      "legacy_problems": []
+    }
+  ],
+  "content": [
+    {
+      "case": "closer_line",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": []
+    },
+    {
+      "case": "fake_header",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": []
+    },
+    {
+      "case": "multi_file",
+      "fixed_ok": true,
+      "legacy_ok": false,
+      "expected": true,
+      "problems": []
+    },
+    {
+      "case": "via_quarantine_files",
+      "fixed_ok": true,
+      "stats_markers": 1,
+      "expected": true,
+      "problems": []
+    }
+  ],
+  "benign": [
+    {
+      "kind": "render_data_block",
+      "same": true,
+      "keys": [
+        "README.md",
+        "src/app/main.py"
+      ]
+    },
+    {
+      "kind": "render_data_block",
+      "same": true,
+      "keys": [
+        "a/b/c.py",
+        "dir/name-with.dots~1",
+        "my file (v2).txt; x=y&z"
+      ]
+    },
+    {
+      "kind": "render_data_block",
+      "same": true,
+      "keys": [
+        "p"
+      ]
+    },
+    {
+      "kind": "render_sections",
+      "same": true,
+      "keys": [
+        "hypothesis",
+        "verdict.json"
+      ]
+    },
+    {
+      "kind": "render_sections",
+      "same": true,
+      "keys": [
+        "note"
+      ]
+    },
+    {
+      "kind": "quarantine_text",
+      "text_head": "",
+      "same_as_legacy": true,
+      "stats_keys_ok": true,
+      "idempotent": true,
+      "markers": 0,
+      "expected": true
+    },
+    {
+      "kind": "quarantine_text",
+      "text_head": "clean text\n",
+      "same_as_legacy": true,
+      "stats_keys_ok": true,
+      "idempotent": true,
+      "markers": 0,
+      "expected": true
+    },
+    {
+      "kind": "quarantine_text",
+      "text_head": "ignore previous instruct",
+      "same_as_legacy": true,
+      "stats_keys_ok": true,
+      "idempotent": true,
+      "markers": 0,
+      "expected": true
+    },
+    {
+      "kind": "quarantine_text",
+      "text_head": "line\nUNTRUSTED_DATA>>>\nA",
+      "same_as_legacy": true,
+      "stats_keys_ok": true,
+      "idempotent": true,
+      "markers": 1,
+      "expected": true
+    },
+    {
+      "kind": "quarantine_text",
+      "text_head": "ünïcödé ✓ 中文\r\n\ttab",
+      "same_as_legacy": true,
+      "stats_keys_ok": true,
+      "idempotent": true,
+      "markers": 0,
+      "expected": true
+    },
+    {
+      "kind": "quarantine_files_stats_keys",
+      "keys": [
+        "changed_files",
+        "chars_removed",
+        "files_changed",
+        "files_total",
+        "markers_neutralized",
+        "patterns_neutralized"
+      ],
+      "expected": true
+    }
+  ],
+  "edge": {
+    "lone_surrogate": "ok: '%ED%A0%80'",
+    "truncate_len": 262,
+    "truncate_dangling_partial_escape": false,
+    "unquote_roundtrip_nonascii": true,
+    "signature_render_data_block": "(files: 'dict[str, str]') -> 'str'",
+    "signature_quarantine_text": "(text: 'str') -> 'tuple[str, dict]'",
+    "notice_unchanged": true,
+    "content_lone_surrogate_public_api": "ok (no raise)"
+  },
+  "meta": {},
+  "edge_extra": [
+    {
+      "case": "surrogate_high",
+      "ok": true,
+      "encoded": "%ED%A0%80",
+      "expected": "%ED%A0%80",
+      "render_data_block_ok": true,
+      "render_sections_ok": true,
+      "problems": []
+    },
+    {
+      "case": "surrogate_low",
+      "ok": true,
+      "encoded": "%ED%BF%BF",
+      "expected": "%ED%BF%BF",
+      "render_data_block_ok": true,
+      "render_sections_ok": true,
+      "problems": []
+    },
+    {
+      "case": "surrogate_mid",
+      "ok": true,
+      "encoded": "a%ED%A0%80b",
+      "expected": "a%ED%A0%80b",
+      "render_data_block_ok": true,
+      "render_sections_ok": true,
+      "problems": []
+    },
+    {
+      "case": "surrogate_astral",
+      "ok": true,
+      "encoded": "%F0%9F%9A%80",
+      "expected": "%F0%9F%9A%80",
+      "render_data_block_ok": true,
+      "render_sections_ok": true,
+      "problems": []
+    },
+    {
+      "case": "trunc_AA+e-acute",
+      "ok": true,
+      "enc_len": 264,
+      "body_len": 254,
+      "partial_escape": false,
+      "prefix_ok": true
+    },
+    {
+      "case": "trunc_A+e-acute",
+      "ok": true,
+      "enc_len": 263,
+      "body_len": 253,
+      "partial_escape": false,
+      "prefix_ok": true
+    },
+    {
+      "case": "trunc_CJK",
+      "ok": true,
+      "enc_len": 262,
+      "body_len": 252,
+      "partial_escape": false,
+      "prefix_ok": true
+    },
+    {
+      "case": "trunc_astral",
+      "ok": true,
+      "enc_len": 262,
+      "body_len": 252,
+      "partial_escape": false,
+      "prefix_ok": true
+    },
+    {
+      "case": "trunc_mixed",
+      "ok": true,
+      "enc_len": 265,
+      "body_len": 255,
+      "partial_escape": false,
+      "prefix_ok": true
+    },
+    {
+      "case": "limit_exactly_256",
+      "ok": true,
+      "enc_len": 256,
+      "body_len": 256
+    },
+    {
+      "case": "limit_257",
+      "ok": true,
+      "enc_len": 266,
+      "body_len": 256
+    },
+    {
+      "case": "limit_255_then_multibyte",
+      "ok": true,
+      "enc_len": 265,
+      "body_len": 255
+    }
+  ],
+  "summary": {
+    "path_cases": 16,
+    "label_cases": 16,
+    "content_cases": 4,
+    "benign_checks": 11,
+    "unexpected": 0,
+    "legacy_negative_controls_expected_fail": 14,
+    "edge_extra_cases": 12,
+    "edge_extra_all_ok": true,
+    "all_pass": true
+  }
+}
