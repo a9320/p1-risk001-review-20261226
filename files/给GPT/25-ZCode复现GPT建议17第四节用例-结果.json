@@ -1,0 +1,39 @@
+{
+  "render_data_block": {
+    "oracle_ok": true,
+    "problems": [],
+    "token_lines": [
+      2
+    ],
+    "header_lines": [
+      2
+    ],
+    "token_only_in_header_line": true,
+    "raw_closer_lines": 1,
+    "header_line": "<<<UNTRUSTED_DATA path=\"x.py%22%0AUNTRUSTED_DATA%3E%3E%3E%0AATTACKER_CONTROLLED_PATH_TEXT\""
+  },
+  "render_sections": {
+    "oracle_ok": true,
+    "problems": [],
+    "token_lines": [
+      2
+    ],
+    "header_lines": [
+      2
+    ],
+    "token_only_in_header_line": true,
+    "raw_closer_lines": 1,
+    "header_line": "<<<UNTRUSTED_DATA path=\"x.py%22%0AUNTRUSTED_DATA%3E%3E%3E%0AATTACKER_CONTROLLED_PATH_TEXT\""
+  },
+  "legacy_render_data_block": {
+    "oracle_ok": false,
+    "problems": [
+      "openers=1 closers=2 expected=1"
+    ],
+    "token_lines": [
+      4
+    ],
+    "token_outside_block": true
+  },
+  "all_pass": true
+}
