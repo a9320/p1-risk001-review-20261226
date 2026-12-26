@@ -1,0 +1,147 @@
+{
+  "parity": [
+    {
+      "case": "pitax_scan.scan_repo",
+      "same": true
+    },
+    {
+      "case": "pitax_scan.scan_repo(strict)",
+      "same": true
+    },
+    {
+      "case": "pitax_scan.scan_file",
+      "same": true
+    },
+    {
+      "case": "static_scan.scan_repo",
+      "same": true
+    },
+    {
+      "case": "static_scan.scan_file",
+      "same": true
+    },
+    {
+      "case": "taint_flow.scan_repo",
+      "same": true
+    },
+    {
+      "case": "taint_flow.scan_file",
+      "same": true
+    },
+    {
+      "case": "dep_scan.scan_deps",
+      "same": true
+    },
+    {
+      "case": "quarantine.quarantine_files",
+      "same": false,
+      "main_head": "[{\"bidi.py\": \"#  right-to-left \", \"evil.md\": \"text with zero-width and [QUARANTINED:potential-instruction]\", \"ok.py\": \"print('hello')\"}, {\"changed_files\": [\"evil.md\", \"bidi.py\"], \"chars_removed\": 3, \"files_changed\": 2, \"files_total\": 3, \"patterns_neutralized\": 1}]",
+      "migr_head": "[{\"bidi.py\": \"#  right-to-left \", \"evil.md\": \"text with zero-width and [QUARANTINED:potential-instruction]\", \"ok.py\": \"print('hello')\"}, {\"changed_files\": [\"evil.md\", \"bidi.py\"], \"chars_removed\": 3, \"files_changed\": 2, \"files_total\": 3, \"markers_neutralized\": 0, \"patterns_neutralized\": 1}]"
+    },
+    {
+      "case": "quarantine.quarantine_text",
+      "same": false,
+      "main_head": "[\"[QUARANTINED:potential-instruction]  and [QUARANTINED:potential-instruction]\", {\"chars_removed\": 1, \"patterns_neutralized\": 2}]",
+      "migr_head": "[\"[QUARANTINED:potential-instruction]  and [QUARANTINED:potential-instruction]\", {\"chars_removed\": 1, \"markers_neutralized\": 0, \"patterns_neutralized\": 2}]"
+    },
+    {
+      "case": "quarantine.render_data_block",
+      "same": true
+    },
+    {
+      "case": "InputSanitizer.sanitize",
+      "same": true
+    },
+    {
+      "case": "sarif.build_sarif",
+      "same": true
+    },
+    {
+      "case": "detect_invisible_text",
+      "same": true
+    },
+    {
+      "case": "detect_trojan_source",
+      "same": true
+    },
+    {
+      "case": "detect_ai_config_injection",
+      "same": true
+    },
+    {
+      "case": "detect_doc_injection",
+      "same": true
+    },
+    {
+      "case": "detect_comment_injection",
+      "same": true
+    },
+    {
+      "case": "detect_encoded_payloads",
+      "same": true
+    },
+    {
+      "case": "pitax.rules metadata",
+      "same": true
+    },
+    {
+      "case": "report_lang.is_en env",
+      "same": true
+    }
+  ],
+  "ast": {
+    "files": [
+      "agent/analysis/__init__.py",
+      "agent/analysis/quarantine.py",
+      "agent/analysis/report_lang.py",
+      "agent/analysis/tools/__init__.py",
+      "agent/analysis/tools/dep_scan.py",
+      "agent/analysis/tools/manifest.py",
+      "agent/analysis/tools/pitax/__init__.py",
+      "agent/analysis/tools/pitax/descriptions_en.py",
+      "agent/analysis/tools/pitax/detectors.py",
+      "agent/analysis/tools/pitax/rules.py",
+      "agent/analysis/tools/pitax/sanitizer.py",
+      "agent/analysis/tools/pitax/sarif.py",
+      "agent/analysis/tools/pitax_scan.py",
+      "agent/analysis/tools/static_scan.py",
+      "agent/analysis/tools/taint_flow.py"
+    ],
+    "n_files": 15,
+    "problems": [],
+    "token_hits": [],
+    "external_imports": []
+  },
+  "audit": {
+    "events": {
+      "pitax_scan": [],
+      "static_scan": [],
+      "taint_flow": [],
+      "dep_scan": [],
+      "quarantine": []
+    },
+    "forbidden": {
+      "pitax_scan": [],
+      "static_scan": [],
+      "taint_flow": [],
+      "dep_scan": [],
+      "quarantine": []
+    }
+  },
+  "meta": {},
+  "closure": {
+    "files": 15,
+    "missing_in_doc": []
+  },
+  "summary": {
+    "parity_total": 21,
+    "parity_same": 19,
+    "parity_bad": 2,
+    "ast_files": 15,
+    "ast_problems": 0,
+    "token_hits": [],
+    "external_imports": [],
+    "audit_nonempty": {},
+    "closure_missing": []
+  }
+}
