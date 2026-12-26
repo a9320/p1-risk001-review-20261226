@@ -1,0 +1,259 @@
+{
+  "date": "20261226",
+  "python": "3.12.10",
+  "started": "14:15:49",
+  "resumed": true,
+  "hashes_before": {
+    "quarantine.py": "1fb2fd18c736f411",
+    "test_boundary": "0168b7808b513bfb",
+    "test_parity": "3b6262002e43341f",
+    "closure": "81619db43ce0b376",
+    "receipt": "2c234826d09729b6",
+    "test_output": "0a9a60b197643cea"
+  },
+  "steps": [
+    {
+      "cmd": "D:\\Git\\Git\\usr\\bin\\bash.exe verify-arena.sh",
+      "cwd": "agent-arena",
+      "rc": 0,
+      "secs": 74.3,
+      "out": "risk001-verify-arena-20261226.txt"
+    },
+    {
+      "cmd": "D:\\python\\python3.12.10\\python.exe -I -X utf8 D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\p1-zcode-review-20261225\\probe_p1.py",
+      "cwd": "workspace",
+      "rc": 0,
+      "secs": 1.2,
+      "out": "probe_p1_run-20261226.log"
+    },
+    {
+      "cmd": "D:\\python\\python3.12.10\\python.exe -I -X utf8 D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\p1-zcode-review-20261225\\probe_p1_v3.py",
+      "cwd": "workspace",
+      "rc": 0,
+      "secs": 1.4,
+      "out": "probe_p1_v3_run-20261226.log"
+    },
+    {
+      "cmd": "D:\\python\\python3.12.10\\python.exe -I -X utf8 D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\p1-zcode-review-20261225\\probe_p1_v4.py",
+      "cwd": "workspace",
+      "rc": 0,
+      "secs": 1.2,
+      "out": "probe_p1_v4_run-20261226.log"
+    },
+    {
+      "cmd": "D:\\python\\python3.12.10\\python.exe -I -X utf8 D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\p1-zcode-review-20261225\\probe_v1_quar_strip.py",
+      "cwd": "workspace",
+      "rc": 0,
+      "secs": 0.1,
+      "out": "probe_v1_quar_strip_run-20261226.log"
+    },
+    {
+      "cmd": "D:\\python\\python3.12.10\\python.exe -I -X utf8 D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\p1-zcode-review-20261225\\probe_gpt17_repro.py",
+      "cwd": "workspace",
+      "rc": 0,
+      "secs": 0.1,
+      "out": "probe_gpt17_repro_run-20261226.log"
+    },
+    {
+      "cmd": "D:\\python\\python3.12.10\\python.exe -I -X utf8 D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\p1-zcode-review-20261225\\negative_control_risk001.py",
+      "cwd": "workspace",
+      "rc": 0,
+      "secs": 0.5,
+      "out": "negative_control_run.log"
+    },
+    {
+      "cmd": "D:\\python\\python3.12.10\\python.exe -I -X utf8 D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\p1-zcode-review-20261225\\receipt_refs_check.py",
+      "cwd": "workspace",
+      "rc": 0,
+      "secs": 0.1,
+      "out": "receipt_refs_check_run-20261226.log"
+    }
+  ],
+  "pass1": {
+    "date": "20261226",
+    "python": "3.12.10",
+    "started": "14:14:01",
+    "resumed": false,
+    "hashes_before": {
+      "quarantine.py": "1fb2fd18c736f411",
+      "test_boundary": "0168b7808b513bfb",
+      "test_parity": "3b6262002e43341f",
+      "closure": "81619db43ce0b376",
+      "receipt": "2c234826d09729b6",
+      "test_output": "0a9a60b197643cea"
+    },
+    "steps": [
+      {
+        "cmd": "D:\\python\\python3.12.10\\python.exe -I -X utf8 D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\p1-zcode-review-20261225\\probe_risk001.py",
+        "cwd": "workspace",
+        "rc": 0,
+        "secs": 0.1,
+        "out": "probe_risk001_run.log"
+      },
+      {
+        "cmd": "D:\\python\\python3.12.10\\python.exe -m unittest tests.test_quarantine_boundary_escape tests.test_analysis_tools_parity tests.test_analysis_tool_boundaries -v",
+        "cwd": "agent-arena",
+        "rc": 0,
+        "secs": 0.2,
+        "out": "risk001-targeted-unittest-20261226.txt"
+      },
+      {
+        "cmd": "D:\\python\\python3.12.10\\python.exe -m unittest discover -s tests -v",
+        "cwd": "agent-arena",
+        "rc": 0,
+        "secs": 68.4,
+        "out": "risk001-unittest-20261226.txt"
+      }
+    ],
+    "sentinel_pre_full": {
+      "step": "pre_full",
+      "exists_at_check": false
+    },
+    "sentinel_post_full": {
+      "step": "post_full",
+      "exists_at_check": true,
+      "exists_after_3s": true,
+      "win": [
+        "cd \\\"/d/desk-top/NVIDIA DGX Spark�ڿ���/ic27-tmp/p1-zcode-review-20261225\\\" && cp -p risk001-unittest-20261226.txt risk001-unittest-20261226.prev-7aa523fe.txt &&",
+        "    if l.startswith('test_r4_3_verify_arena (') or l.startswith('test_r4_4_wsl_env ('):",
+        "\\\" ic27-tmp/p1-zcode-review-20261225/rerun_risk001_summary.json ic27-tmp/p1-zcode-review-20261225/risk001-unittest-20261226.txt",
+        "cd \\\"/d/desk-top/NVIDIA DGX Spark�ڿ���/ic27-tmp/p1-zcode-review-20261225\\\" && cp -p risk001-unittest-20261226.txt risk001-unittest-20261226.prev-7aa523fe.txt &&",
+        "    if l.startswith('test_r4_3_verify_arena (') or l.startswith('test_r4_4_wsl_env ('):",
+        "\\\" ic27-tmp/p1-zcode-review-20261225/rerun_risk001_summary.json ic27-tmp/p1-zcode-review-20261225/risk001-unittest-20261226.txt",
+        "cd \\\"/d/desk-top/NVIDIA DGX Spark�ڿ���/ic27-tmp/p1-zcode-review-20261225\\\" && cp -p risk001-unittest-20261226.txt risk001-unittest-20261226.prev-7aa523fe.txt &&",
+        "    if l.startswith('test_r4_3_verify_arena (') or l.startswith('test_r4_4_wsl_env ('):",
+        "\\\" ic27-tmp/p1-zcode-review-20261225/rerun_risk001_summary.json ic27-tmp/p1-zcode-review-20261225/risk001-unittest-20261226.txt"
+      ],
+      "wsl": [],
+      "action": "left in place",
+      "exists_after_action": true
+    },
+    "hashes_after": {
+      "quarantine.py": "1fb2fd18c736f411",
+      "test_boundary": "0168b7808b513bfb",
+      "test_parity": "3b6262002e43341f",
+      "closure": "81619db43ce0b376",
+      "receipt": "2c234826d09729b6",
+      "test_output": "0a9a60b197643cea"
+    },
+    "hashes_unchanged_during_run": true,
+    "finished": "14:15:13"
+  },
+  "sentinel_pre_verify": {
+    "step": "pre_verify",
+    "exists_at_check": true,
+    "exists_after_3s": true,
+    "win": [],
+    "wsl": [],
+    "action": "deleted (no live unittest/verify-arena process)",
+    "exists_after_action": false
+  },
+  "sentinel_post_verify": {
+    "step": "post_verify",
+    "exists_at_check": true,
+    "exists_after_3s": true,
+    "win": [],
+    "wsl": [],
+    "action": "deleted (no live unittest/verify-arena process)",
+    "exists_after_action": false
+  },
+  "extra": {
+    "probe_v1_quar_strip": {
+      "rc": 0,
+      "first_line": "{\"benign_total\": 12, \"benign_same\": 12, \"unexpected\": 0, \"expected_difference_R2\": {\"main_keeps_marker_verbatim\": true, \"migr_markers_neutralized\": 1, \"migr_no_longer_has_marker\": true}, \"all_pass\": true}"
+    },
+    "probe_gpt17_repro": {
+      "rc": 0,
+      "first_line": "{"
+    },
+    "negative_control_risk001": {
+      "rc": 0,
+      "first_line": "{"
+    },
+    "receipt_refs_check": {
+      "rc": 0,
+      "first_line": "{"
+    }
+  },
+  "full": {
+    "ran": [
+      "Ran 498 tests in 68.242s"
+    ],
+    "verdict": [
+      "OK"
+    ],
+    "counts": {
+      "ok": 491,
+      "skipped": 1,
+      "expected_failure": 6,
+      "FAIL": 0,
+      "ERROR": 0
+    },
+    "r4_lines": [
+      "test_r4_3_verify_arena (test_qa_result_wiring.TestR4RegressionBoundary.test_r4_3_verify_arena)",
+      "test_r4_4_wsl_env (test_qa_result_wiring.TestR4RegressionBoundary.test_r4_4_wsl_env)"
+    ]
+  },
+  "targeted": {
+    "ran": [
+      "Ran 106 tests in 0.039s"
+    ],
+    "verdict": [
+      "OK"
+    ],
+    "counts": {
+      "ok": 100,
+      "skipped": 0,
+      "expected_failure": 6,
+      "FAIL": 0,
+      "ERROR": 0
+    }
+  },
+  "verify": {
+    "verify_lines": [
+      "verify-arena: PASS (tests_ran=498 tests_rc=0 demo_rc=0 cred_hits=0)"
+    ],
+    "ran": [
+      "Ran 498 tests in 70.936s",
+      "Ran 88 tests in 2.191s"
+    ],
+    "verdict": [
+      "OK",
+      "OK"
+    ],
+    "tail": [
+      "-- old-88 assertion set (10 files) single run --",
+      "Ran 88 tests in 2.191s",
+      "",
+      "OK",
+      "",
+      "verify-arena: PASS (tests_ran=498 tests_rc=0 demo_rc=0 cred_hits=0)"
+    ]
+  },
+  "probes": {
+    "v1": [
+      "{\"parity_total\": 21, \"parity_same\": 19, \"parity_bad\": 2, \"ast_files\": 15, \"ast_problems\": 0, \"token_hits\": [], \"external_imports\": [], \"audit_nonempty\": {}, \"closure_missing\": []}"
+    ],
+    "v3": [
+      "{\"closure_ok\": true, \"closure_problems\": [], \"full_ok\": true, \"full_rows\": 15, \"nine_all_hit\": true, \"nine_all_same\": true, \"ast_problems\": 0, \"is_en\": {\"default_main\": false, \"default_migr\": false, \"en_main\": true, \"en_migr\": true, \"same\": true, \"restored\": true}}"
+    ],
+    "v4": [
+      "{\"all_nine_hit\": true, \"all_same\": true, \"all_hashes_match\": true}"
+    ]
+  },
+  "git": {
+    "head": "ce9e4dd",
+    "porcelain": 243,
+    "modified": 3
+  },
+  "hashes_after": {
+    "quarantine.py": "1fb2fd18c736f411",
+    "test_boundary": "0168b7808b513bfb",
+    "test_parity": "3b6262002e43341f",
+    "closure": "81619db43ce0b376",
+    "receipt": "2c234826d09729b6",
+    "test_output": "0a9a60b197643cea"
+  },
+  "hashes_unchanged_during_run": true,
+  "finished": "14:17:20"
+}
