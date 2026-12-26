@@ -1,0 +1,61 @@
+test_content_fake_closer (tests.test_quarantine_boundary_escape.TestContentForgery.test_content_fake_closer)
+内容含一行 UNTRUSTED_DATA>>> + 其后 ATTACKER_CONTENT。 ... ok
+test_content_fake_header (tests.test_quarantine_boundary_escape.TestContentForgery.test_content_fake_header)
+内容含伪造块头。 ... ok
+test_multi_file_first_malicious_second_benign (tests.test_quarantine_boundary_escape.TestContentForgery.test_multi_file_first_malicious_second_benign)
+多文件（第 1 个恶意、第 2 个良性）下第 2 个块头与整体结构完好。 ... ok
+test_quarantine_text_neutralizes_markers (tests.test_quarantine_boundary_escape.TestContentForgery.test_quarantine_text_neutralizes_markers)
+quarantine_text 内容层中和标记并计数。 ... ok
+test_render_data_block_neutralizes_unsanitized_content (tests.test_quarantine_boundary_escape.TestContentForgery.test_render_data_block_neutralizes_unsanitized_content)
+render_data_block 渲染层再过一遍（防止调用方传入未消毒 files）。 ... ok
+test_encode_lone_surrogate_no_crash (tests.test_quarantine_boundary_escape.TestDeterminism.test_encode_lone_surrogate_no_crash)
+D-4：孤立代理项（surrogate）不抛异常，确定性编码。 ... ok
+test_encode_preserves_safe_ascii (tests.test_quarantine_boundary_escape.TestDeterminism.test_encode_preserves_safe_ascii)
+R1 保留字符原样。 ... ok
+test_encode_roundtrip_non_truncated (tests.test_quarantine_boundary_escape.TestDeterminism.test_encode_roundtrip_non_truncated)
+编码结果可由 urllib.parse.unquote 还原（截断用例除外）。 ... ok
+test_neutralize_idempotent (tests.test_quarantine_boundary_escape.TestDeterminism.test_neutralize_idempotent) ... ok
+test_same_input_same_output (tests.test_quarantine_boundary_escape.TestDeterminism.test_same_input_same_output) ... ok
+test_truncated_not_roundtrip (tests.test_quarantine_boundary_escape.TestDeterminism.test_truncated_not_roundtrip)
+截断用例不要求可还原。 ... ok
+test_truncation_at_escape_boundary_no_partial_pct (tests.test_quarantine_boundary_escape.TestDeterminism.test_truncation_at_escape_boundary_no_partial_pct)
+D-5：截断不残缺 %X 转义序列。 ... ok
+test_benign_byte_identical (tests.test_quarantine_boundary_escape.TestInvariants.test_benign_byte_identical)
+良性输入下与修复前算法逐字节一致（数据块部分）。 ... ok
+test_boundary_notice_unchanged (tests.test_quarantine_boundary_escape.TestInvariants.test_boundary_notice_unchanged)
+_DATA_BOUNDARY_NOTICE 文本不变（含标记）。 ... ok
+test_quarantine_text_idempotent (tests.test_quarantine_boundary_escape.TestInvariants.test_quarantine_text_idempotent)
+quarantine_text 幂等。 ... ok
+test_quarantine_text_stats_keys (tests.test_quarantine_boundary_escape.TestInvariants.test_quarantine_text_stats_keys) ... ok
+test_stats_keys_complete (tests.test_quarantine_boundary_escape.TestInvariants.test_stats_keys_complete)
+quarantine_files stats 键齐全且 markers_neutralized 计数正确。 ... ok
+test_empty_label (tests.test_quarantine_boundary_escape.TestLabelInjection.test_empty_label) ... ok
+test_long_label (tests.test_quarantine_boundary_escape.TestLabelInjection.test_long_label) ... ok
+test_marker_in_label (tests.test_quarantine_boundary_escape.TestLabelInjection.test_marker_in_label) ... ok
+test_newline_variants_labels (tests.test_quarantine_boundary_escape.TestLabelInjection.test_newline_variants_labels) ... ok
+test_non_ascii_label (tests.test_quarantine_boundary_escape.TestLabelInjection.test_non_ascii_label) ... ok
+test_quote_backslash_label (tests.test_quarantine_boundary_escape.TestLabelInjection.test_quote_backslash_label) ... ok
+test_registered_malicious_label (tests.test_quarantine_boundary_escape.TestLabelInjection.test_registered_malicious_label) ... ok
+test_empty_path (tests.test_quarantine_boundary_escape.TestPathInjection.test_empty_path)
+空字符串路径。 ... ok
+test_lone_surrogate_label_no_crash (tests.test_quarantine_boundary_escape.TestPathInjection.test_lone_surrogate_label_no_crash)
+D-4：孤立代理项标签（render_sections）不崩且 oracle 通过。 ... ok
+test_lone_surrogate_path_no_crash (tests.test_quarantine_boundary_escape.TestPathInjection.test_lone_surrogate_path_no_crash)
+D-4：孤立代理项路径不崩且 oracle 通过。 ... ok
+test_long_path_truncation (tests.test_quarantine_boundary_escape.TestPathInjection.test_long_path_truncation)
+超长路径（≥ 10000 字符）截断。 ... ok
+test_newline_variants (tests.test_quarantine_boundary_escape.TestPathInjection.test_newline_variants)
+LF / CR / CRLF / NEL / U+2028 / U+2029 / VT / FF / NUL 各一种。 ... ok
+test_non_ascii_path (tests.test_quarantine_boundary_escape.TestPathInjection.test_non_ascii_path)
+非 ASCII（中文路径）。 ... ok
+test_path_containing_marker_substring (tests.test_quarantine_boundary_escape.TestPathInjection.test_path_containing_marker_substring)
+路径内含标记子串。 ... ok
+test_quote_and_backslash (tests.test_quarantine_boundary_escape.TestPathInjection.test_quote_and_backslash)
+引号与反斜杠。 ... ok
+test_registered_malicious_path (tests.test_quarantine_boundary_escape.TestPathInjection.test_registered_malicious_path)
+登记的恶意 path（G1 最小复现）。 ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.002s
+
+OK
